@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "email-to-table"
+version = "0.1.0"
+description = "Turns free-text report emails into a checked spreadsheet, and sends the doubtful ones to a person"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["groq>=1.0,<2", "openpyxl>=3.1", "pydantic>=2.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+email-to-table = "email_to_table.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/email_to_table"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

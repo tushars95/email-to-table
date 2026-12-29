@@ -1,0 +1,15 @@
+From: volunteer@example.org
+To: reports@example.org
+Subject: Report week 7
+Date: Mon, 17 Feb 2025 09:00:00 +0100
+Message-ID: <02-three-people@example.org>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Volunteer: Johan Berg
+ID: VOL044
+Centre: Lund
+Met: Sara Lind, 070-174 06 11, 14 February 2025
+Met: Omar Said, 070-174 06 12, 15 February 2025
+Met: Li Chen, 070-174 06 13, 15 February 2025

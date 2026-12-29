@@ -1,0 +1,39 @@
+From: volunteer@example.org
+To: reports@example.org
+Subject: Report with photo
+Date: Mon, 17 Feb 2025 09:00:00 +0100
+Message-ID: <06-attachment@example.org>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="outer"
+
+--outer
+Content-Type: multipart/alternative; boundary="inner"
+
+--inner
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Volunteer: Johan Berg
+ID: VOL044
+Centre: Lund
+Met: Eva Ros, 070-174 06 45, 2025-02-11
+
+--inner
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Volunteer: Johan Berg<br>ID: VOL044<br>Centre: Lund<br>Met: Eva Ros, 070-1=
+74 06 45, 2025-02-11<br></p>
+
+--inner--
+
+--outer
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="photo.png"
+MIME-Version: 1.0
+
+bm90IGEgcmVhbCBwaWN0dXJl
+
+--outer--

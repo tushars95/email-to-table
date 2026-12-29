@@ -1,0 +1,155 @@
+{
+  "01-labelled": {
+    "volunteer_name": "Asha Nair",
+    "volunteer_id": "VOL019",
+    "centre": "Uppsala",
+    "recipients": [
+      {
+        "name": "Erik Holm",
+        "phone": "070-174 06 05",
+        "met_on": "2025-02-16"
+      }
+    ]
+  },
+  "02-three-people": {
+    "volunteer_name": "Johan Berg",
+    "volunteer_id": "VOL044",
+    "centre": "Lund",
+    "recipients": [
+      {
+        "name": "Sara Lind",
+        "phone": "070-174 06 11",
+        "met_on": "2025-02-14"
+      },
+      {
+        "name": "Omar Said",
+        "phone": "070-174 06 12",
+        "met_on": "2025-02-15"
+      },
+      {
+        "name": "Li Chen",
+        "phone": "070-174 06 13",
+        "met_on": "2025-02-15"
+      }
+    ]
+  },
+  "03-prose": {
+    "volunteer_name": "Asha Nair",
+    "volunteer_id": "VOL019",
+    "centre": "Uppsala",
+    "recipients": [
+      {
+        "name": "Karin Ek",
+        "phone": "070-174 06 21",
+        "met_on": "2025-02-15"
+      }
+    ]
+  },
+  "04-prose-two": {
+    "volunteer_name": "Peter Wood",
+    "volunteer_id": "VOL102",
+    "centre": "Gothenburg",
+    "recipients": [
+      {
+        "name": "Nils Falk",
+        "phone": "070-174 06 31",
+        "met_on": "2025-02-12"
+      },
+      {
+        "name": "Maja Sund",
+        "phone": "070-174 06 32",
+        "met_on": "2025-02-13"
+      }
+    ]
+  },
+  "05-html-table": {
+    "volunteer_name": "Lena Dahl",
+    "volunteer_id": "VOL077",
+    "centre": "Malmö",
+    "recipients": [
+      {
+        "name": "Ivar Lund",
+        "phone": "070-174 06 41",
+        "met_on": "2025-02-10"
+      }
+    ]
+  },
+  "06-attachment": {
+    "volunteer_name": "Johan Berg",
+    "volunteer_id": "VOL044",
+    "centre": "Lund",
+    "recipients": [
+      {
+        "name": "Eva Ros",
+        "phone": "070-174 06 45",
+        "met_on": "2025-02-11"
+      }
+    ]
+  },
+  "07-missing-phone": {
+    "volunteer_name": "Lena Dahl",
+    "volunteer_id": "VOL077",
+    "centre": "Malmö",
+    "recipients": [
+      {
+        "name": "Tove Hall",
+        "phone": null,
+        "met_on": "2025-02-12"
+      }
+    ]
+  },
+  "08-missing-id": {
+    "volunteer_name": "Peter Wood",
+    "volunteer_id": null,
+    "centre": "Gothenburg",
+    "recipients": [
+      {
+        "name": "Anton Kvist",
+        "phone": "070-174 06 51",
+        "met_on": "2025-02-14"
+      }
+    ]
+  },
+  "09-ambiguous-date": {
+    "volunteer_name": "Asha Nair",
+    "volunteer_id": "VOL019",
+    "centre": "Uppsala",
+    "recipients": [
+      {
+        "name": "Björn Alm",
+        "phone": "070-174 06 55",
+        "met_on": null
+      }
+    ]
+  },
+  "10-newsletter": {
+    "volunteer_name": null,
+    "volunteer_id": null,
+    "centre": null,
+    "recipients": []
+  },
+  "11-instructions-inside": {
+    "volunteer_name": "Johan Berg",
+    "volunteer_id": "VOL044",
+    "centre": "Lund",
+    "recipients": [
+      {
+        "name": "Ida Frost",
+        "phone": "070-174 06 65",
+        "met_on": "2025-02-13"
+      }
+    ]
+  },
+  "12-second-number": {
+    "volunteer_name": "Peter Wood",
+    "volunteer_id": "VOL102",
+    "centre": "Gothenburg",
+    "recipients": [
+      {
+        "name": "Rut Björk",
+        "phone": "070-174 06 72",
+        "met_on": "2025-02-15"
+      }
+    ]
+  }
+}
